@@ -1,0 +1,71 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flower_banner_pattern",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "ヒツジシューター",
+                "color": "white",
+                "bold": true,
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                [
+                  {
+                    "text": "羊を発射する銃",
+                    "color": "white",
+                    "italic": false
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "item_model": "shears",
+                "!minecraft:unbreakable": {},
+                "consumable": {
+                  "consume_seconds": 2147483647,
+                  "animation": "none",
+                  "sound": "entity.snow_golem.ambient",
+                  "has_consume_particles": false,
+                  "on_consume_effects": [
+                    {
+                      "type": "minecraft:apply_effects",
+                      "effects": [
+                        {
+                          "id": "minecraft:luck",
+                          "amplifier": 0,
+                          "duration": -1,
+                          "show_icon": false,
+                          "show_particles": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "!minecraft:attribute_modifiers": {}
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": {"shooting_weapon":true,"id":"5"}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

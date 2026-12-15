@@ -1,0 +1,70 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "クロスボウ",
+                "bold": true,
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                [
+                  {
+                    "text": "何の変哲もないただのクロスボウ",
+                    "color": "white",
+                    "italic": false
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "!minecraft:unbreakable": {},
+                "!minecraft:attribute_modifiers": {}
+              }
+            },
+            {
+              "function": "set_enchantments",
+              "enchantments": {
+                "infinity": 1
+              }
+            },
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": {"shooting_weapon":true,"id":1}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": {"shooting_weapon":true,"id":"1"}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

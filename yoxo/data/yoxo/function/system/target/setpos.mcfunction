@@ -1,0 +1,2 @@
+give @s minecraft:armor_stand[entity_data={id:"minecraft:armor_stand",Tags:["spawn_pos","type_creeper"],NoGravity:1b},custom_name='{"text":"クリーパー"}']
+give @s minecraft:armor_stand[entity_data={id:"minecraft:armor_stand",Tags:["spawn_pos","type_ghast"],NoGravity:1b},custom_name='{"text":"ガスト"}']

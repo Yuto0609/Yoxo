@@ -1,0 +1,1 @@
+$loot give @s loot yoxo:shooting/$(weapon_id)/give
