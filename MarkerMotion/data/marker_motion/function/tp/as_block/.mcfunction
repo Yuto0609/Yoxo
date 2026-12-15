@@ -6,7 +6,7 @@
 #   function marker_motion:tp/6
 
 # これが呼び出される時は接触したことになるので位置移動と接触チェックを起動する
-    data modify storage neac: _.tp[5][].success set value 1b
+    data modify storage neac: _.tp[4][].success set value 1b
 
 # 位置を変更
     tp @e[type=marker,tag=MarkerMotion.me,x=0,limit=1] ~ ~ ~

@@ -6,7 +6,7 @@
 #   function marker_motion:tp/block/point
 
 # これが呼び出される時は接触したことになるので位置移動と接触チェックを起動する
-    data modify storage neac: _.tp[5][].success set value 1b
+    data modify storage neac: _.tp[4][].success set value 1b
 
 # ブロックに埋まってたら位置を修復しようとする
     scoreboard players set #MarkerMotion.PosRepair neac_value 10

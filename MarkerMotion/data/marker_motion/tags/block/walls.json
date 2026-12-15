@@ -22,7 +22,9 @@
     "deepslate_tile_wall",
     "deepslate_brick_wall",
     "mud_brick_wall",
+    "tuff_wall",
     "polished_tuff_wall",
-    "tuff_brick_wall"
+    "tuff_brick_wall",
+    "resin_brick_wall"
   ]
 }

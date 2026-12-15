@@ -6,6 +6,7 @@
     "jungle_stairs",
     "acacia_stairs",
     "dark_oak_stairs",
+    "pale_oak_stairs",
     "crimson_stairs",
     "warped_stairs",
     "mangrove_stairs",
@@ -53,7 +54,9 @@
     "waxed_cut_copper_stairs",
     "waxed_oxidized_cut_copper_stairs",
     "mud_brick_stairs",
+    "tuff_stairs",
     "polished_tuff_stairs",
-    "tuff_brick_stairs"
+    "tuff_brick_stairs",
+    "resin_brick_stairs"
   ]
 }

@@ -31,8 +31,8 @@
 # 到達目標位置を取得してそこまでの間にブロックがあるかチェック
     # その際targetタグがいればヒット判定も返す
         tag @s add MarkerMotion.me
-        tp 0-0-0-0-0 ~ ~ ~
-        execute as 0-0-0-0-0 run function marker_motion:tp/
+        tp 1604-1604-1604-1604-1604 ~ ~ ~
+        execute as 1604-1604-1604-1604-1604 run function marker_motion:tp/
         tag @s remove MarkerMotion.me
 
 # スピード減少

@@ -1,5 +1,6 @@
 {
   "values": [
+    "candle",
     "white_candle",
     "orange_candle",
     "magenta_candle",
@@ -15,7 +16,6 @@
     "brown_candle",
     "green_candle",
     "red_candle",
-    "black_candle",
-    "candle"
+    "black_candle"
   ]
 }

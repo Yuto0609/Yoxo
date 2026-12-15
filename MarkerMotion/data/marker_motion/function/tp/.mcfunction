@@ -34,7 +34,7 @@
     execute if score #MarkerMotion.TMP neac_value matches 1.. run scoreboard players remove #MarkerMotion.TMP neac_value 1
 
 # ifに引っかからない対策で少しだけ後ろに移動しておく
-    execute positioned as @s run tp @s ^ ^ ^-0.0000152587890625
+    execute positioned as @s run tp @s ^ ^ ^-0.00006103515625
 
 # GravitySumが0でなければ移動後のY座標から重力分を引いた座標に移動する
     execute unless score #MarkerMotion.GravitySum neac_value matches 0 store result score #MarkerMotion.TMP neac_value run data get entity @s Pos[1] 1000000
@@ -49,5 +49,5 @@
 
 
 # kill
-    execute in overworld run tp @s 0.0 0.0 0.0
-    execute in overworld run tp 0-0-0-0-0 0.0 0.0 0.0
+    execute in neac: run tp @s 0.0 0.0 0.0
+    execute in neac: run tp 1604-1604-1604-1604-1604 0.0 0.0 0.0
