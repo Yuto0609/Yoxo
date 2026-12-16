@@ -1,4 +1,6 @@
 {
-  "type": "reference",
-  "name": "marker_motion:block_check/shape/erosion/pitcher_crop/offset/up_not"
+  "type": "minecraft:all_of",
+  "terms": [
+    "marker_motion:block_check/shape/erosion/pitcher_crop/offset/up_not"
+  ]
 }
