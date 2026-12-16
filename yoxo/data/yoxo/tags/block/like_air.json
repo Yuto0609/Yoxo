@@ -21,7 +21,7 @@
     "#pressure_plates",
     "#stone_pressure_plates",
     "#wooden_pressure_plates",
-    "chain",
+    "#minecraft:chains",
     "end_rod",
     "#candles",
     "moss_carpet",
