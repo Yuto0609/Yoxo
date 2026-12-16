@@ -1,12 +1,12 @@
 {
-  "condition": "any_of",
+  "type": "any_of",
   "terms": [
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/condition/collision"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/condition/no_collision"
     }
   ]

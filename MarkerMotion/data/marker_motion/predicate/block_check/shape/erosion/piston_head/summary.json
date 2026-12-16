@@ -1,28 +1,28 @@
 {
-  "condition": "any_of",
+  "type": "any_of",
   "terms": [
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/up"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/down"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/south"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/north"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/east"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/offset/west"
     }
   ]

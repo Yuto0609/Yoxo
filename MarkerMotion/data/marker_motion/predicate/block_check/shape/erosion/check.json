@@ -1,12 +1,12 @@
 {
-  "condition": "all_of",
+  "type": "all_of",
   "terms": [
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/piston_head/check"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/erosion/pitcher_crop/check"
     }
   ]

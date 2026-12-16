@@ -1,11 +1,11 @@
 {
-  "condition": "any_of",
+  "type": "any_of",
   "terms": [
     {
-      "condition": "any_of",
+      "type": "any_of",
       "terms": [
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -26,7 +26,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -48,7 +48,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -72,10 +72,10 @@
       ]
     },
     {
-      "condition": "any_of",
+      "type": "any_of",
       "terms": [
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -96,7 +96,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -118,7 +118,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "condition": "any_of",
+      "type": "any_of",
       "terms": [
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -166,7 +166,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -188,7 +188,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -212,10 +212,10 @@
       ]
     },
     {
-      "condition": "any_of",
+      "type": "any_of",
       "terms": [
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -236,7 +236,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {
@@ -258,7 +258,7 @@
           }
         },
         {
-          "condition": "entity_properties",
+          "type": "entity_properties",
           "entity": "this",
           "predicate": {
             "location": {

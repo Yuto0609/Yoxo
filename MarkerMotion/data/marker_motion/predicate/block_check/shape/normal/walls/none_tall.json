@@ -1,6 +1,6 @@
 [
   {
-    "condition": "location_check",
+    "type": "location_check",
     "predicate": {
       "block": {
         "blocks": "#marker_motion:walls"
@@ -8,9 +8,9 @@
     }
   },
   {
-    "condition": "inverted",
+    "type": "inverted",
     "term": {
-      "condition": "location_check",
+      "type": "location_check",
       "predicate": {
         "block": {
           "state": {
@@ -21,9 +21,9 @@
     }
   },
   {
-    "condition": "inverted",
+    "type": "inverted",
     "term": {
-      "condition": "location_check",
+      "type": "location_check",
       "predicate": {
         "block": {
           "state": {
@@ -34,9 +34,9 @@
     }
   },
   {
-    "condition": "inverted",
+    "type": "inverted",
     "term": {
-      "condition": "location_check",
+      "type": "location_check",
       "predicate": {
         "block": {
           "state": {
@@ -47,9 +47,9 @@
     }
   },
   {
-    "condition": "inverted",
+    "type": "inverted",
     "term": {
-      "condition": "location_check",
+      "type": "location_check",
       "predicate": {
         "block": {
           "state": {
@@ -60,9 +60,9 @@
     }
   },
   {
-    "condition": "inverted",
+    "type": "inverted",
     "term": {
-      "condition": "location_check",
+      "type": "location_check",
       "predicate": {
         "block": {
           "state": {
@@ -73,10 +73,10 @@
     }
   },
   {
-    "condition": "any_of",
+    "type": "any_of",
     "terms": [
       {
-        "condition": "entity_properties",
+        "type": "entity_properties",
         "entity": "this",
         "predicate": {
           "distance": {

@@ -1,12 +1,12 @@
 {
-  "condition": "any_of",
+  "type": "any_of",
   "terms": [
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/normal/bell/not_floor"
     },
     {
-      "condition": "reference",
+      "type": "reference",
       "name": "marker_motion:block_check/shape/normal/bell/floor"
     }
   ]

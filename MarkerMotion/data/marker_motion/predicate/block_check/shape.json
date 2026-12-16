@@ -1,10 +1,10 @@
 {
-  "condition": "all_of",
+  "type": "all_of",
   "terms": [
     {
-      "condition": "inverted",
+      "type": "inverted",
       "term": {
-        "condition": "location_check",
+        "type": "location_check",
         "predicate": {
           "block": {
             "blocks": "#marker_motion:.no_collision"
@@ -13,12 +13,12 @@
       }
     },
     {
-      "condition": "any_of",
+      "type": "any_of",
       "terms": [
         {
-          "condition": "inverted",
+          "type": "inverted",
           "term": {
-            "condition": "location_check",
+            "type": "location_check",
             "predicate": {
               "block": {
                 "blocks": "#marker_motion:.not_fullblock"
@@ -27,279 +27,279 @@
           }
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/erosion/summary"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/amethysts/summary"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/bell/summary"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/walls/summary"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/anvil"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/azaleas"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/bamboo"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/bars"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/beds"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/big_dripleaf"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/brewing_stand"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/cactus"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/cakes"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/campfires"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/candle"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/carpets"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/cauldron"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/chains"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/chests"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/chorus_plant"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/comparator"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/composter"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/conduit"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/copper_golem_statues"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/daylight_detector"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/decorated_pot"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/dirt_path"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/doors"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/dragon_egg"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/dried_ghast"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/enchanting_table"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/end_portal_frame"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/end_rod"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/ender_chest"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/farmland"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/fence_gates"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/fences"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/flower_pots"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/glass_panes"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/grindstone"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/heavy_core"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/honey_block"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/hopper"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/ladder"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/lanterns"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/lectern"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/lightning_rods"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/lily_pad"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/mob_heads"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/mud"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/pale_moss_carpet"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/piston_head"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/pistons"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/pitcher_crop"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/pointed_dripstone"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/repeater"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/sculk_sensor"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/sculk_shrieker"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/sea_pickle"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/slabs"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/sniffer_egg"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/snow"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/soul_sand"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/stairs"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/stonecutter"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/trapdoors"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/turtle_egg"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/wall_hanging_sign"
         },
         {
-          "condition": "reference",
+          "type": "reference",
           "name": "marker_motion:block_check/shape/normal/wooden_shelves"
         }
       ]
