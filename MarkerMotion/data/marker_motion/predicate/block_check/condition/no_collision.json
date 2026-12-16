@@ -1,17 +1,17 @@
-[
-  {
-    "type": "inverted",
-    "term": {
-      "type": "reference",
-      "name": "marker_motion:block_check/shape/erosion/check"
-    }
-  },
-  {
-    "type": "location_check",
-    "predicate": {
-      "block": {
-        "blocks": "#marker_motion:.no_collision"
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "inverted",
+      "term": "marker_motion:block_check/shape/erosion/check"
+    },
+    {
+      "type": "location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#marker_motion:.no_collision"
+        }
       }
     }
-  }
-]
+  ]
+}

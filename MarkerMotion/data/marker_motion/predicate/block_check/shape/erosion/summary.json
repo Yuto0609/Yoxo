@@ -1,13 +1,7 @@
 {
   "type": "any_of",
   "terms": [
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/shape/erosion/piston_head/summary"
-    },
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/shape/erosion/pitcher_crop/summary"
-    }
+    "marker_motion:block_check/shape/erosion/piston_head/summary",
+    "marker_motion:block_check/shape/erosion/pitcher_crop/summary"
   ]
 }

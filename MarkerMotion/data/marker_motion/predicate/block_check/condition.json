@@ -1,13 +1,7 @@
 {
   "type": "any_of",
   "terms": [
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/condition/collision"
-    },
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/condition/no_collision"
-    }
+    "marker_motion:block_check/condition/collision",
+    "marker_motion:block_check/condition/no_collision"
   ]
 }

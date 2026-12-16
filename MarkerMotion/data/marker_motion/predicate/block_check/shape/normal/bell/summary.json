@@ -1,13 +1,7 @@
 {
   "type": "any_of",
   "terms": [
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/shape/normal/bell/not_floor"
-    },
-    {
-      "type": "reference",
-      "name": "marker_motion:block_check/shape/normal/bell/floor"
-    }
+    "marker_motion:block_check/shape/normal/bell/not_floor",
+    "marker_motion:block_check/shape/normal/bell/floor"
   ]
 }
