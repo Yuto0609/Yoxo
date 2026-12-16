@@ -6,9 +6,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:flower_banner_pattern",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "カボチャボム",
@@ -18,7 +18,7 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
               "lore": [
                 [
@@ -32,7 +32,7 @@
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "item_model": "pumpkin",
                 "!minecraft:unbreakable": {},
@@ -60,7 +60,7 @@
               }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {"shooting_weapon":true,"id":"6"}
             }
           ]

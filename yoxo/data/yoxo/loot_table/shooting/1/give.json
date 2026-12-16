@@ -6,9 +6,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:crossbow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "クロスボウ",
@@ -17,7 +17,7 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
               "lore": [
                 [
@@ -31,20 +31,20 @@
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "!minecraft:unbreakable": {},
                 "!minecraft:attribute_modifiers": {}
               }
             },
             {
-              "function": "set_enchantments",
+              "type": "set_enchantments",
               "enchantments": {
                 "infinity": 1
               }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {"shooting_weapon":true,"id":1}
             }
           ]
@@ -57,9 +57,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:arrow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {"shooting_weapon":true,"id":"1"}
             }
           ]
