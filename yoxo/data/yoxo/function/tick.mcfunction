@@ -10,7 +10,9 @@
 #右クリ検知
   execute as @a if score @s UsingItem matches 1.. at @s run function yoxo:system/weapon/
 
-
+#回復
+  effect give @a saturation infinite 1 true
+  effect give @a regeneration infinite 1 true
 
 #スコアリセット等
   scoreboard players reset @a[scores={UseCarrotStick=1..}] UseCarrotStick

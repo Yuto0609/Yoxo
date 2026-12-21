@@ -40,6 +40,9 @@
 #チャンクロード
   forceload add 0 0
 
+#スポーン地点
+  setworldspawn 23 -18 128
+
 #データ設定
   function yoxo:system/description
 
