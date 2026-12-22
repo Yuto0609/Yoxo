@@ -15,7 +15,7 @@
   particle cloud ~ ~0.5 ~ 0.1 0.1 0.1 0 1 force
 
 #見た目アイテムの召喚
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1},Tags:["item_pumpkin"],PickupDelay:32767,Invulnerable:1b,NoGravity:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1},Tags:["item_pumpkin"],PickupDelay:32767,Invulnerable:1b,NoGravity:1b}
 
 #marker_motion
   function marker_motion:

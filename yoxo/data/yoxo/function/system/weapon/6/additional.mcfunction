@@ -1,9 +1,9 @@
 #表示用アイテムを召喚
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1b},Tags:["this","bomb_pumpkin","0"],PickupDelay:32767,Invulnerable:1b}
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1b},Tags:["this","bomb_pumpkin","1"],PickupDelay:32767,Invulnerable:1b}
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1b},Tags:["this","bomb_pumpkin","2"],PickupDelay:32767,Invulnerable:1b}
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1b},Tags:["this","bomb_pumpkin","3"],PickupDelay:32767,Invulnerable:1b}
-  summon item ~ ~ ~ {Item:{id:"minecraft:jack_o_lantern",count:1b},Tags:["this","bomb_pumpkin","4"],PickupDelay:32767,Invulnerable:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1b},Tags:["this","bomb_pumpkin","0"],PickupDelay:32767,Invulnerable:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1b},Tags:["this","bomb_pumpkin","1"],PickupDelay:32767,Invulnerable:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1b},Tags:["this","bomb_pumpkin","2"],PickupDelay:32767,Invulnerable:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1b},Tags:["this","bomb_pumpkin","3"],PickupDelay:32767,Invulnerable:1b}
+  summon item ~ ~ ~ {Item:{id:"minecraft:carved_pumpkin",count:1b},Tags:["this","bomb_pumpkin","4"],PickupDelay:32767,Invulnerable:1b}
 
 #Motion用数値を生成
   execute as @e[type=item,tag=this,distance=..16] store result score @s Counter run random value -30..30
