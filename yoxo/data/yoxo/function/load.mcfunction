@@ -28,7 +28,7 @@
   scoreboard players set #100 Num 100
 
   #ゲーム時間
-  scoreboard players set #EndTick GameTick 2400
+  scoreboard players set #EndTick GameTick 600
 
 #チーム定義
   team add target
