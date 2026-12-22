@@ -1,0 +1,71 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flower_banner_pattern",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "強制終了ボタン",
+                "color": "red",
+                "bold": true,
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "entity": "this",
+              "lore": [
+                [
+                  {
+                    "text": "ゲームを強制終了",
+                    "color": "white",
+                    "italic": false
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_model": "stone_button",
+                "!minecraft:unbreakable": {},
+                "consumable": {
+                  "consume_seconds": 2147483647,
+                  "animation": "none",
+                  "sound": "entity.snow_golem.ambient",
+                  "has_consume_particles": false,
+                  "on_consume_effects": [
+                    {
+                      "type": "minecraft:apply_effects",
+                      "effects": [
+                        {
+                          "id": "minecraft:luck",
+                          "amplifier": 0,
+                          "duration": -1,
+                          "show_icon": false,
+                          "show_particles": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "!minecraft:attribute_modifiers": {}
+              }
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": {"shooting_weapon":true,"id":"8"}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

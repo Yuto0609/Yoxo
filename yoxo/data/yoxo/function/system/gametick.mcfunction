@@ -3,6 +3,7 @@
   execute if score @s GameTick matches -160 run title @s times 0t 60t 10t
   execute if score @s GameTick matches -160 run title @s title ""
   execute if score @s GameTick matches -160 run title @s subtitle ""
+  execute if score @s GameTick matches -160 run title @s actionbar ""
   execute if score @s GameTick matches -160 run data modify storage shooting: title set value {"text":"射"}
   execute if score @s GameTick matches -160 run playsound block.lever.click master @s[x=0] ~ ~ ~ 1 1
   execute if score @s GameTick matches -158 run data modify storage shooting: title.text set value "射的"
